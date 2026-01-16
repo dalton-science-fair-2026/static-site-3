@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static site example</title>
+    
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="Topnav">
+        <h1><a href="#">Static example</a></h1>
+        <div class="Links">
+            <a href="https://dalton-science-fair-2026.github.io/static-site-1/">Example #1</a>
+            &bull;
+            <a href="https://dalton-science-fair-2026.github.io/static-site-2/">Example #2</a>
+            &bull;
+            <a href="https://dalton-science-fair-2026.github.io/static-site-3/">Example #3</a>
+        </div>
+    </div>
+    <div class="Main">
+        <div class="Content">
+            <h1 style="text-align: center;font-size: 4em;">Static example</h1>
+            <p>Used for Dalton's 2026 Science fair data! The content on this page is relatively the same from the other examples, adjusted here and there for the addition of new packages and modules.</p>
+            <div class="Important">
+                <b>Examples for this site:</b>
+                <ul>
+                    <li>Confetti JS</li>
+                    <ul>
+                        <li>Size: 7.9 KB (<a target="_blank" href="https://bundlephobia.com/package/js-confetti@0.13.1">Source</a>: Used minified value)</li>
+                        <li>Click <code>Primary</code> to see!</li>
+                    </ul>
+                    <li>Axios</li>
+                    <ul>
+                        <li>Size: 36.8 KB (<a target="_blank" href="https://bundlephobia.com/package/axios@1.13.2">Source</a>: Used minified value)</li>
+                        <li>Click <code>Secondary</code> to fetch URL</li>
+                    </ul>
+                </ul>
+            </div>
+            <code id="axiosResult">Result appears here</code>
+            <div class="Buttons">
+                <button onclick="javascript:createConfetti()" class="primary">Primary</button>
+                <button onclick="javascript:fetchURL()" class="secondary">Secondary</button>
+                <button disabled>Disabled button</button>
+            </div>
+            <i style="text-align: center;opacity: .5;">Static Example #3: Two packages</i>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
